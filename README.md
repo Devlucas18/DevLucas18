@@ -1,71 +1,59 @@
-# 👩🏻‍💻 Lucas Araujo
+# 👩🏻‍💻 Lucas Araújo
 
-**`Desenvolvedor FullStack`**
+### Desenvolvedor Full Stack em formação 🚀
 
-Me chamo Lucas de Souza Martins Araújo, tenho 19 anos e sou natural do Distrito Federal. Estou no segundo semestre de Engenharia de Software na UCB. Sou apaixonado por tecnologia e soluções digitais.
+Sou **Lucas de Souza Martins Araújo**, tenho **19 anos**, sou do **Distrito Federal** e estou no **2º semestre de Engenharia de Software pela UCB**.  
+Tenho grande interesse em tecnologia, desenvolvimento web e soluções digitais eficientes.
 
-### 🤖 Linguagens e Tecnologias
+Busco evoluir constantemente, unindo **boa lógica**, **aprendizado rápido** e **prática em projetos reais**.
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Java" 
-    title="Java"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" 
-/>
+---
 
-<br/>
-<br/>
+## 🧠 Tecnologias e Ferramentas
 
-### 📊 Estatísticas
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=Devlucas18&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devlucas18&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="35" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="35" />
 </p>
+
+---
+
+## 📊 GitHub Stats
+
+> Cards com cache elevado para evitar indisponibilidade 🚀
+
+<p align="center">
+  <img 
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=Devlucas18&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br&cache_seconds=86400"
+  />
+  <img 
+    height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devlucas18&theme=tokyonight&layout=compact&langs_count=8&cache_seconds=86400"
+  />
+</p>
+
+---
+
+## 🎯 Objetivos Atuais
+
+- 📌 Consolidar fundamentos em **Back-end**
+- 📌 Evoluir em **JavaScript e Python**
+- 📌 Criar projetos completos (Front + Back)
+- 📌 Ingressar profissionalmente na área de **TI / Desenvolvimento**
+
+---
+
+## 📫 Contato
+
+- 💼 LinkedIn: *adicione aqui*
+- 📧 Email: *adicione aqui*
+- 🌐 Portfólio: *em construção*
+
+---
+
+⭐ *Sinta-se à vontade para explorar meus repositórios e acompanhar minha evolução!*
