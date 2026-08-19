@@ -2,7 +2,7 @@
 
 ### Desenvolvedor Full Stack em formação 🚀
 
-Sou **Lucas de Souza Martins Araújo**, tenho **19 anos**, sou do **Distrito Federal** e estou no **3º semestre de Engenharia de Software pela UCB**.  
+Sou **Lucas de Souza Martins Araújo**, tenho **19 anos**, sou do **Distrito Federal** e estou no **4º semestre de Engenharia de Software pela UCB**.  
 Tenho grande interesse em tecnologia, desenvolvimento web e soluções digitais eficientes.
 
 Busco evoluir constantemente, unindo **boa lógica**, **aprendizado rápido** e **prática em projetos reais**.
